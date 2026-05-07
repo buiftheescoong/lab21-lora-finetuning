@@ -2,6 +2,12 @@
 
 **Học viên**: Bùi Thế Công — 2A202600008
 
+## GitHub Repository
+
+| Item | URL |
+|------|-----|
+| Lab notebook + results | https://github.com/buiftheescoong/lab21-lora-finetuning |
+
 ## HuggingFace Hub
 
 | Artifact | URL |
